@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halo! | Portfolio Fresh Graduate</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #020617;
+            color: #f8fafc;
+        }
+
+        .glass-card {
+            background: rgba(30, 41, 59, 0.5);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(59, 130, 246, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover {
+            border-color: rgba(59, 130, 246, 0.5);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px -15px rgba(59, 130, 246, 0.3);
+        }
+
+        .gradient-text {
+            background: linear-gradient(to right, #60a5fa, #3b82f6, #2563eb);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .blob {
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: rgba(37, 99, 235, 0.15);
+            filter: blur(100px);
+            border-radius: 50%;
+            z-index: -1;
+        }
+
+        .tech-pattern {
+            background-image: radial-gradient(rgba(59, 130, 246, 0.08) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden tech-pattern">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 w-full z-50 glass-card border-none bg-slate-900/80">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-xl font-bold tracking-tighter">
+                <span class="text-blue-500">CYBER</span>DEV
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#hero" class="hover:text-blue-400 transition">Halo</a>
+                <a href="#skills" class="hover:text-blue-400 transition">Skill</a>
+                <a href="#blog" class="hover:text-blue-400 transition">Blog</a>
+                <a href="#projects" class="hover:text-blue-400 transition">Project</a>
+            </div>
+            <a href="https://www.instagram.com/aryaa__ajaaa" class="bg-blue-600 hover:bg-blue-700 px-5 py-2 rounded-full text-sm font-semibold transition shadow-lg shadow-blue-600/20">Kontak Yuk!</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden text-center">
+        <div class="blob -top-20 -left-20"></div>
+        <div class="blob -bottom-20 -right-20 bg-indigo-500/10"></div>
+        
+        <div class="max-w-4xl mx-auto px-6 space-y-8 relative">
+            <div class="inline-block px-4 py-1 rounded-full bg-blue-900/30 border border-blue-500/30 text-blue-400 text-sm font-medium animate-bounce">
+                🚀 Fresh Graduate SMK Cyber Media Jakarta
+            </div>
+            
+            <!-- Headline satu baris ke samping -->
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight text-white tracking-tight">
+                Halo, gue <span class="gradient-text"> Arya Maulana Rahman</span>
+            </h1>
+            
+            <p class="text-slate-400 text-lg md:text-xl leading-relaxed max-w-2xl mx-auto">
+                Baru banget lulus dan lagi semangat-semangatnya buat eksplor dunia teknologi. Gue suka ngulik jaringan sekaligus bikin kode yang fungsional. Yuk kenalan lebih jauh!
+            </p>
+            
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-6 pt-4">
+                <a href="#projects" class="w-full sm:w-auto bg-blue-600 hover:bg-blue-700 px-10 py-4 rounded-xl font-bold transition flex items-center justify-center group">
+                    Liat Project <i class="fas fa-arrow-right ml-2 text-sm group-hover:translate-x-1 transition"></i>
+                </a>
+                <div class="flex items-center space-x-6">
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-24 bg-slate-900/50 relative">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Senjata Tempur Gue</h2>
+                <p class="text-slate-400">Teknologi yang gue kuasai buat bikin solusi digital.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Cisco -->
+                <div class="glass-card p-10 rounded-2xl text-center group">
+                    <div class="w-20 h-20 bg-blue-500/10 rounded-2xl flex items-center justify-center mx-auto mb-6 border border-blue-500/20 group-hover:bg-blue-500/20 transition">
+                        <i class="fas fa-project-diagram text-4xl text-blue-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Cisco</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Paham soal routing, switching, dan konfigurasi jaringan skala medium pakai Packet Tracer atau device asli.</p>
+                </div>
+                
+                <!-- MikroTik -->
+                <div class="glass-card p-10 rounded-2xl text-center group">
+                    <div class="w-20 h-20 bg-blue-500/10 rounded-2xl flex items-center justify-center mx-auto mb-6 border border-blue-500/20 group-hover:bg-blue-500/20 transition">
+                        <i class="fas fa-server text-4xl text-blue-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">MikroTik</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Bisa manage bandwidth, firewall, sampe setting Hotspot buat keperluan kantor atau sekolah.</p>
+                </div>
+                
+                <!-- HTML -->
+                <div class="glass-card p-10 rounded-2xl text-center group">
+                    <div class="w-20 h-20 bg-blue-500/10 rounded-2xl flex items-center justify-center mx-auto mb-6 border border-blue-500/20 group-hover:bg-blue-500/20 transition">
+                        <i class="fab fa-html5 text-4xl text-blue-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">HTML & Web Dev</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Ngerakit struktur website yang rapi dan responsif biar enak dilihat di semua device.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="py-24">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-3xl font-bold mb-2 text-white">Catatan Harian</h2>
+                    <p class="text-slate-400 text-lg">Gue suka sharing ilmu dan pengalaman di sini.</p>
+                </div>
+                <a href="#" class="text-blue-500 font-semibold mt-4 md:mt-0 hover:underline flex items-center">Liat semua artikel <i class="fas fa-chevron-right ml-2 text-xs"></i></a>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <article class="glass-card group cursor-pointer p-8 rounded-2xl relative overflow-hidden">
+                    <div class="absolute -right-8 -top-8 w-24 h-24 bg-blue-600/10 rounded-full blur-2xl group-hover:bg-blue-600/20 transition"></div>
+                    <div class="text-blue-400 text-xs font-bold uppercase tracking-widest mb-3">Networking</div>
+                    <h3 class="text-2xl font-bold mb-4 group-hover:text-blue-400 transition">Cara gampang setting OSPF di Cisco</h3>
+                    <p class="text-slate-400 text-sm mb-6 leading-relaxed">Nggak perlu pusing, ini langkah-langkah simpel buat kalian yang baru belajar OSPF di Packet Tracer. Dijamin langsung nyambung!</p>
+                    <div class="flex items-center text-xs text-slate-500 border-t border-slate-700/50 pt-4">
+                        <span class="mr-4 flex items-center"><i class="far fa-calendar-alt mr-2 text-blue-500"></i> 12 Feb 2024</span>
+                        <span class="flex items-center"><i class="far fa-clock mr-2 text-blue-500"></i> 5 Menit Baca</span>
+                    </div>
+                </article>
+
+                <article class="glass-card group cursor-pointer p-8 rounded-2xl relative overflow-hidden">
+                    <div class="absolute -right-8 -top-8 w-24 h-24 bg-blue-600/10 rounded-full blur-2xl group-hover:bg-blue-600/20 transition"></div>
+                    <div class="text-blue-400 text-xs font-bold uppercase tracking-widest mb-3">Web Dev</div>
+                    <h3 class="text-2xl font-bold mb-4 group-hover:text-blue-400 transition">Kenapa Tailwind CSS nagih banget?</h3>
+                    <p class="text-slate-400 text-sm mb-6 leading-relaxed">Pengalaman gue pindah dari CSS murni ke Tailwind. Spoiler: Bikin kerjaan jadi sat-set dan coding jadi lebih asik!</p>
+                    <div class="flex items-center text-xs text-slate-500 border-t border-slate-700/50 pt-4">
+                        <span class="mr-4 flex items-center"><i class="far fa-calendar-alt mr-2 text-blue-500"></i> 05 Feb 2024</span>
+                        <span class="flex items-center"><i class="far fa-clock mr-2 text-blue-500"></i> 3 Menit Baca</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Section -->
+    <section id="projects" class="py-24 bg-blue-600/5 relative">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4 text-white">Yang Pernah Gue Garap</h2>
+                <p class="text-slate-400">Portfolio project hasil ngulik di sekolah.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Project 1 -->
+                <div class="glass-card p-8 rounded-2xl group border-l-4 border-l-blue-600">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="w-12 h-12 bg-blue-500/10 rounded-xl flex items-center justify-center text-blue-500 group-hover:bg-blue-500 group-hover:text-white transition duration-300">
+                            <i class="fas fa-globe text-2xl"></i>
+                        </div>
+                        <i class="fas fa-external-link-alt text-slate-600 group-hover:text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-2 group-hover:text-blue-400 transition">Company Profile IT</h4>
+                    <p class="text-sm text-slate-400 mb-6">Website landing page buat startup fiktif tugas akhir sekolah. Udah full responsif.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-slate-800 text-[10px] text-blue-400 rounded-full border border-blue-500/20 font-bold tracking-wider uppercase">HTML</span>
+                        <span class="px-3 py-1 bg-slate-800 text-[10px] text-blue-400 rounded-full border border-blue-500/20 font-bold tracking-wider uppercase">Tailwind</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="glass-card p-8 rounded-2xl group border-l-4 border-l-blue-600">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="w-12 h-12 bg-blue-500/10 rounded-xl flex items-center justify-center text-blue-500 group-hover:bg-blue-500 group-hover:text-white transition duration-300">
+                            <i class="fas fa-sitemap text-2xl"></i>
+                        </div>
+                        <i class="fas fa-external-link-alt text-slate-600 group-hover:text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-2 group-hover:text-blue-400 transition">Topology Network Lab</h4>
+                    <p class="text-sm text-slate-400 mb-6">Konfigurasi jaringan 3 departemen dengan inter-VLAN routing dan DHCP server.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-slate-800 text-[10px] text-blue-400 rounded-full border border-blue-500/20 font-bold tracking-wider uppercase">Cisco</span>
+                        <span class="px-3 py-1 bg-slate-800 text-[10px] text-blue-400 rounded-full border border-blue-500/20 font-bold tracking-wider uppercase">NetSim</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="glass-card p-8 rounded-2xl group border-l-4 border-l-blue-600">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="w-12 h-12 bg-blue-500/10 rounded-xl flex items-center justify-center text-blue-500 group-hover:bg-blue-500 group-hover:text-white transition duration-300">
+                            <i class="fas fa-wifi text-2xl"></i>
+                        </div>
+                        <i class="fas fa-external-link-alt text-slate-600 group-hover:text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-2 group-hover:text-blue-400 transition">Hotspot Voucher System</h4>
+                    <p class="text-sm text-slate-400 mb-6">Integrasi MikroTik dengan User Manager buat sistem voucher WiFi otomatis.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-slate-800 text-[10px] text-blue-400 rounded-full border border-blue-500/20 font-bold tracking-wider uppercase">MikroTik</span>
+                        <span class="px-3 py-1 bg-slate-800 text-[10px] text-blue-400 rounded-full border border-blue-500/20 font-bold tracking-wider uppercase">Hotspot</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-slate-800 text-center">
+        <div class="max-w-6xl mx-auto px-6">
+            <p class="text-slate-500 text-sm mb-6">Dibuat dengan semangat ☕ Arya Maulana Rahman</p>
+            <div class="flex justify-center space-x-4 mb-8">
+                <a href="https://www.instagram.com/aryaa__ajaaa" class="w-10 h-10 flex items-center justify-center rounded-lg bg-slate-800 text-slate-400 hover:text-blue-500 transition border border-slate-700"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/arya-maulana-4a2390383/" class="w-10 h-10 flex items-center justify-center rounded-lg bg-slate-800 text-slate-400 hover:text-blue-500 transition border border-slate-700"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/Aryaaa3003" class="w-10 h-10 flex items-center justify-center rounded-lg bg-slate-800 text-slate-400 hover:text-blue-500 transition border border-slate-700"><i class="fab fa-github"></i></a>
+            </div>
+            <p class="text-[10px] text-slate-600 uppercase tracking-widest">&copy; 2024 Portfolio. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
